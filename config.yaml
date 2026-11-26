@@ -1,0 +1,22 @@
+# area: bounding box or EEZ-exclusion polygon for the high seas pocket
+# off Peru/Ecuador. Confirm against EJF / SPRFMO before filling in.
+area:
+  name: "TODO"
+  bbox: null  # [min_lon, min_lat, max_lon, max_lat]
+
+# 12-month window to analyse
+period:
+  start: "TODO"  # YYYY-MM-DD
+  end: "TODO"    # YYYY-MM-DD
+
+# GFW gear type code for squid jiggers (check API docs)
+gear_type: "TODO"
+
+# flag states to include, empty list = all flags present in the area
+flags: []
+
+# minimum gap duration (hours) to count as an AIS gap
+gap_threshold_hours: 12
+
+# thresholds used for the sensitivity check in step 5
+gap_threshold_sensitivity_hours: [6, 12, 24, 48]
